@@ -1,0 +1,22 @@
+{
+  "name": "com.twoamgames.soundsystem",
+  "version": "1.0.0",
+  "displayName": "Sound System",
+  "description": "A small reusable Unity audio runtime with configurable mixer buses, persisted volume settings, and a bounded AudioSource pool.",
+  "unity": "2023.1",
+  "license": "MIT",
+  "author": {
+    "name": "2AM Games"
+  },
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Audio Setup",
+      "description": "Start quickly: import the sample and place its wired AudioManager prefab in one scene, then explore 2D/3D playback and mixer buses.",
+      "path": "Samples~/BasicAudioSetup",
+      "interactiveImport": true
+    }
+  ]
+}

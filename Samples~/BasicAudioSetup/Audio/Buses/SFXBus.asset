@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2151c07829470da405bcccd750526, type: 3}
+  m_Name: SFXBus
+  m_EditorClassIdentifier: TwoAMGames.SoundSystem::TwoAMGames.SoundSystem.AudioBusDefinition
+  _id: SFX
+  _mixerGroup: {fileID: 243560951471895466, guid: 3a07db797eea746b0b1d57ba2399d9f0, type: 2}
+  _exposedVolumeParameter: SFX_Volume
+  _defaultVolumeDb: 0
+  _minDistance: 1
+  _maxDistance: 500
+  _rolloffMode: 0
